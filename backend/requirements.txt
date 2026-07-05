@@ -1,0 +1,9 @@
+fastapi==0.111.0
+uvicorn==0.30.1
+sqlmodel==0.0.19
+pydantic==2.7.4
+pymupdf==1.24.5
+pdf2image==1.17.0
+pillow==10.3.0
+google-generativeai==0.5.4
+python-multipart==0.0.9
